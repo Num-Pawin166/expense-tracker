@@ -1,0 +1,21 @@
+# Node modules folder
+node_modules/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment variables
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Build output (ถ้ามี)
+dist/
+build/
+
+# SQLite database file (ถ้าต้องการไม่เก็บ)
+database.db
