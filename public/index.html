@@ -1,0 +1,65 @@
+<!-- public/index.html -->
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Expense Tracker</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>จดบันทึกรายรับ-รายจ่าย</h1>
+      <div id="userBox">
+        <span id="username"></span>
+        <button id="btnLogout" style="display:none">ออกจากระบบ</button>
+      </div>
+    </header>
+
+    <section id="auth">
+      <div class="card">
+        <h2>ล็อกอิน / ลงทะเบียน</h2>
+        <input id="usernameInput" placeholder="ชื่อผู้ใช้" />
+        <input id="passwordInput" placeholder="รหัสผ่าน" type="password" />
+        <div class="row">
+          <button id="btnLogin">ล็อกอิน</button>
+          <button id="btnRegister">ลงทะเบียน</button>
+        </div>
+        <div id="authMsg" class="msg"></div>
+      </div>
+    </section>
+
+    <section id="tracker" style="display:none">
+      <div class="card">
+        <h2>เพิ่มรายการ</h2>
+        <div class="row">
+          <select id="type">
+            <option value="income">รายรับ</option>
+            <option value="expense">รายจ่าย</option>
+          </select>
+          <input id="amount" type="number" placeholder="จำนวนเงิน" />
+          <input id="date" type="date" />
+        </div>
+        <input id="category" placeholder="หมวดหมู่" />
+        <input id="note" placeholder="หมายเหตุ" />
+        <div class="row">
+          <button id="btnAdd">บันทึก</button>
+        </div>
+        <div id="transMsg" class="msg"></div>
+      </div>
+
+      <div class="card">
+        <h2>รายการย้อนหลัง (1 ปี)</h2>
+        <div id="summary"></div>
+        <table id="transTable">
+          <thead><tr><th>วันที่</th><th>ประเภท</th><th>จำนวน</th><th>หมวด</th><th>หมายเหตุ</th><th>ลบ</th></tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </section>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>
